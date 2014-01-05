@@ -5,7 +5,7 @@ Copyright 2013 - 2014 Vikas Burman. All rights reserved.
 
 ***
 
-SPA IS FREE, OPEN SOURCE (MIT LICENSE) AND ALWAYS WILL BE.
+SPA IS FREE, OPEN SOURCE [(MIT LICENSE)](https://github.com/vikasburman/spa/blob/master/license.txt) AND ALWAYS WILL BE.
 
 ***
 
