@@ -1,5 +1,3 @@
-Release Notes
-===
 __27-Jul-2013: Release 0.0.1 (Initial release)__
 
 1. Initial release for over the shoulder alpha testing.
