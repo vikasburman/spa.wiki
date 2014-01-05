@@ -28,3 +28,6 @@ This app when opened directly in a browser (double-click on spa.html file), work
 
 __What is the default password of a new data file?__
 Irrespective of whatever password you provide while creating a new data file, it gets reset to '1234'. This is intentional and to avoid mistakes. As soon as file is created, you can reset the password that you want on the settings page, which opens by default.
+
+__Have more queries?__ 
+Send me a mail at [me@vikasburman.com](mailto:me@vikasburman.com)
