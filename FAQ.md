@@ -1,6 +1,9 @@
 __How to install this app?__
 This app does not require any special steps to install. There are no dependencies on the OS, registry or like. You can just download the ZIP file from latest release, unzip it in any folder of your choice and depending on the platform you are in, run the corresponding shell script to run it. E.g., on Windows platform, double-click on spa-win.bat.
 
+__How do I use this app?__
+To know what all you can do and how to do that, check out (User's Guide)[https://github.com/vikasburman/spa/wiki/Help].
+
 __I already have a previous version of the app. How do I upgrade it?__
 Upgrade is as simple as overwriting the existing folder with new files in latest ZIP. Since it does not include any data file, your data files will never be overwritten. Additionally, you should follow install instructions (if any) in the release notes as well. Generally it will be to run another shell script which will take care of everything else.
 
