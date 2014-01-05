@@ -20,3 +20,11 @@ SPA is different from other password storage apps in following ways:
 
 
 To get answers to common questions, check out [FAQ](https://github.com/vikasburman/spa/wiki/FAQ) and to get started with application have a look at [User's Guide](https://github.com/vikasburman/spa/wiki/Help).
+
+
+***
+See also:
+
+[About](https://github.com/vikasburman/spa/wiki/About)
+
+[Release Notes](https://github.com/vikasburman/spa/wiki/Release-Notes)
