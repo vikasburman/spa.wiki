@@ -19,12 +19,11 @@ SPA is different from other password storage apps in following ways:
 * Stores data in a text file (as encrypted or plain text) that you can carry with you for physical security.
 
 
-To get answers to common questions, check out ##[FAQ](https://github.com/vikasburman/spa/wiki/FAQ) and to get started with application have a look at [User's Guide](https://github.com/vikasburman/spa/wiki/Help).
-
+To get answers to common questions, check out [**FAQ**](https://github.com/vikasburman/spa/wiki/FAQ) and to get started with application have a look at [**User's Guide**](https://github.com/vikasburman/spa/wiki/Help).
 
 
 ***
-See also:
+**See also:**
 
 * [About](https://github.com/vikasburman/spa/wiki/About)
 * [Release Notes](https://github.com/vikasburman/spa/wiki/Release-Notes)
