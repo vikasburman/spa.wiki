@@ -1,6 +1,6 @@
 **SPA** - _Simple Passwords App_ is a simple, smart, secure, and sufficient portable app to store all your passwords.
 
-Copyright 2013 - 2014 Vikas Burman. All rights reserved.
+Copyright 2013 - 2025 Vikas Burman. All rights reserved.
 
 
 ***
